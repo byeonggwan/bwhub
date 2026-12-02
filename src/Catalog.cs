@@ -83,6 +83,15 @@ namespace BwHub
                 PreviewLight = "expanded-light.png", PreviewDark = "expanded-dark.png",
                 Glyph = "", Tint = new[] { "#EEEDFE", "#534AB7", "#3C3489", "#CECBF6" }
             },
+            new CatalogEntry
+            {
+                AppId = "VoiceWakeWidget", Repo = "windows-voice-wake-widget", Exe = "VoiceWakeWidget.exe",
+                NameKo = "Antigravity 음성 호출", NameEn = "Antigravity Voice",
+                DescKo = "버튼 · 오프라인 호출어(\"자비스\")로 Antigravity 음성 모드 시작", DescEn = "Start Antigravity Voice Mode with a click or offline wake word",
+                Sizes = new[] { WidgetSize.Regular },
+                PreviewLight = "preview-light.png", PreviewDark = "preview-dark.png",
+                Glyph = "\uE720", Tint = new[] { "#E6F4EA", "#137333", "#0D3B1E", "#A8DAB5" }
+            },
         };
     }
 
