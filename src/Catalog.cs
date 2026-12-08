@@ -92,6 +92,15 @@ namespace BwHub
                 PreviewLight = "preview-light.png", PreviewDark = "preview-dark.png",
                 Glyph = "\uE720", Tint = new[] { "#E6F4EA", "#137333", "#0D3B1E", "#A8DAB5" }
             },
+            new CatalogEntry
+            {
+                AppId = "TodayGmail", Repo = "windows-today-gmail-widget", Exe = "TodayGmail.exe",
+                NameKo = "오늘 메일", NameEn = "Today Gmail",
+                DescKo = "여러 구글 계정의 오늘 수신 메일을 선택한 라벨만 한눈에", DescEn = "Today's emails from selected labels across all your Google accounts",
+                Sizes = new[] { WidgetSize.Compact, WidgetSize.Regular, WidgetSize.Wide },
+                PreviewLight = "preview-wide.png", PreviewDark = "preview-wide-dark.png",
+                Glyph = "\uE715", Tint = new[] { "#FCE8E6", "#C5221F", "#5C1916", "#F28B82" }
+            },
         };
     }
 
